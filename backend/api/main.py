@@ -34,6 +34,8 @@ from ml.predictor import ModelNotAvailable
 from ml.refresh import refresh_predictions
 from ml.runtime import predictor
 
+import utils.transport
+import utils.session
 settings = get_settings()
 settings.validate_for_production()
 
